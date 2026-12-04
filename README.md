@@ -26,9 +26,6 @@ DeepSeek Harness installs it as a bundle.
 dsh plugin --profile web add github:eustin/just-enough-engineering
 ```
 
-Use one way per host. A local copy plus the plugin means two same-name catalog
-entries, and the local copy wins.
-
 ## When it fires
 
 Frontmatter triggers on defensive work — error handling, retry/backoff/timeout,
