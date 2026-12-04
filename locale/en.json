@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Just enough engineering",
+    "description": "Gates defensive machinery - error handling, retries, validation, config flags, abstractions - on probability times impact, and says in one line what was skipped.",
+    "detail": "docs/DETAIL.md"
+  }
+}

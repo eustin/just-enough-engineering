@@ -1,0 +1,56 @@
+{
+  "name": "just-enough-engineering",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness bundle for the just-enough-engineering skill: gates error handling, retries, validation, config flags and abstractions on probability times impact before an agent adds them.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills/",
+    "locale/",
+    "docs/",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skill",
+    "skill",
+    "over-engineering",
+    "yagni",
+    "risk-gate",
+    "engineering-discipline"
+  ],
+  "author": "eustin (https://github.com/eustin)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eustin/just-enough-engineering.git"
+  },
+  "homepage": "https://github.com/eustin/just-enough-engineering#readme",
+  "bugs": {
+    "url": "https://github.com/eustin/just-enough-engineering/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

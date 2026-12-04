@@ -1,0 +1,8 @@
+# Bundle layer for just-enough-engineering.
+#
+# `dsh plugin --profile <name> add just-enough-engineering` mounts this layer.
+# The row loads index.js, which registers the skill from
+# skills/just-enough-engineering/SKILL.md through ctx.skills.register.
+- insert:
+    - id: just-enough-engineering
+      name: just-enough-engineering
