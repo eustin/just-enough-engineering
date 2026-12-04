@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="icon.svg">
-    <source media="(prefers-color-scheme: light)" srcset="icon-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="icon-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="icon.svg">
     <img src="icon.svg" width="112" height="112" alt="Just enough engineering">
   </picture>
 </p>
