@@ -11,15 +11,23 @@ DeepSeek Harness bundle.
 
 ## Install
 
-DeepSeek Harness:
+Any host that reads a `SKILL.md` copies the skill directory into its skills
+root.
+
+```sh
+git clone --depth 1 https://github.com/eustin/just-enough-engineering.git
+mkdir -p ~/.agents/skills
+cp -R just-enough-engineering/skills/just-enough-engineering ~/.agents/skills/
+```
+
+DeepSeek Harness installs it as a bundle.
 
 ```sh
 dsh plugin --profile web add github:eustin/just-enough-engineering
 ```
 
-Other hosts: copy `skills/just-enough-engineering/` into the host's skills
-root. Use one way per host: a local copy plus the plugin means two same-name
-catalog entries, and the local copy wins.
+Use one way per host. A local copy plus the plugin means two same-name catalog
+entries, and the local copy wins.
 
 ## When it fires
 
