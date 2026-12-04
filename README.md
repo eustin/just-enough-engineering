@@ -33,8 +33,8 @@ mid-edit when one is being added. No tell fires, skill says stop.
 
 ## Development
 
-`npm test` runs the bundle smoke test. CI runs it on Node 22 and 24 for every
-push and PR.
+`npm test` runs the bundle smoke test. CI runs it on Node 22 for every push and
+PR.
 
 ## Docs and license
 
