@@ -38,7 +38,7 @@ mid-edit when one is being added. No tell fires, skill says stop.
 This is a prompt-only skill. It contains a five-question gate that decides
 whether a risk is worth mitigating and whether there is a "cheap" way to
 mitigate it. High-stakes areas like auth, secrets and data loss are mandatory
-and must be handled regardless of their likelihood.
+and handled regardless of their likelihood.
 
 ## Development
 
