@@ -31,6 +31,11 @@ validation, guards, fallbacks, config flags, one-example interfaces/factories,
 compat shims, tests for unreachable behaviour, unmeasured caching — and
 mid-edit when one is being added. No tell fires, skill says stop.
 
+## Development
+
+`npm test` runs the bundle smoke test. CI runs it on Node 22 and 24 for every
+push and PR.
+
 ## Docs and license
 
 Detail: [docs/DETAIL.md](https://github.com/eustin/just-enough-engineering/blob/main/docs/DETAIL.md). MIT.
