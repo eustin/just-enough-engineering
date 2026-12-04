@@ -9,9 +9,8 @@ example. Probability × impact is the risk estimate the gate uses: how likely
 that failure is, times how much it costs when it happens. High risk earns the
 machinery, low risk earns a noted skip.
 
-Based on George Fairbanks's
-*Just Enough Software Architecture*: effort should match the risk of failure.
-Also a DeepSeek Harness bundle.
+Based on George Fairbanks's *Just Enough Software Architecture*: effort should
+match the risk of failure. Also a DeepSeek Harness bundle.
 
 ## Install
 
