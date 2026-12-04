@@ -2,7 +2,8 @@
 
 Agent skill that gates defensive machinery — error handling, retries,
 validation, config flags, abstractions — on probability × impact before
-writing it, and says in one line what it skipped. Also a DeepSeek Harness bundle.
+writing it, and says in one line what it skipped. Named after George
+Fairbanks's *Just Enough Software Architecture*; also a DeepSeek Harness bundle.
 
 ## Install
 
