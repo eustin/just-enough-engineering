@@ -1,7 +1,7 @@
 # just-enough-engineering
 
 LLMs tend to over-architect by covering edge cases that may never occur.
-Under-architecting is no better, as sloppy code fails. This skill weighs each
+Under-architecting is no better. Sloppy code fails. This skill weighs each
 risk by the probability it materialises and the impact it has if it does. It
 then builds only what is just enough to mitigate it.
 
