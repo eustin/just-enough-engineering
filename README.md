@@ -1,16 +1,18 @@
 # just-enough-engineering
 
-Agent skill that gates defensive machinery on probability × impact before
-writing it, and says in one line what it skipped.
+LLMs tend to over-architect by covering edge cases that may never happen.
+Under-architecting is no better, as sloppy code fails. This skill weighs each
+risk by the probability it materialises and the impact it has if it does. It
+then builds only what is just enough to mitigate it.
 
-Defensive machinery is code whose only job is to guard against a failure: a
-retry, a fallback, a validation, a config flag, an abstraction built from one
-example. Probability × impact is the risk estimate the gate uses: how likely
-that failure is, times how much it costs when it happens. High risk earns the
-machinery, low risk earns a noted skip.
+Defensive machinery is code whose only job is to guard against a failure, such
+as a retry, a fallback, a validation, a config flag, or an abstraction built
+from one example. High risk earns the machinery, low risk earns a one-line skip
+of what was left out.
 
-Based on George Fairbanks's *Just Enough Software Architecture*: effort should
-match the risk of failure. Also a DeepSeek Harness bundle.
+Based on George Fairbanks's *Just Enough Software Architecture*, which holds
+that effort should match the risk of failure. It is an agent skill for any host
+that reads SKILL.md, and a DeepSeek Harness bundle.
 
 ## Install
 
