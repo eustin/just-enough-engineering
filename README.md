@@ -31,7 +31,7 @@ cp -R just-enough-engineering/skills/just-enough-engineering ~/.agents/skills/
 DeepSeek Harness installs it as a bundle.
 
 ```sh
-dsh plugin --profile web add github:eustin/just-enough-engineering
+dsh plugin --profile <profile> add github:eustin/just-enough-engineering
 ```
 
 ## When it fires
