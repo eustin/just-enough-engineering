@@ -28,10 +28,9 @@ dsh plugin --profile web add github:eustin/just-enough-engineering
 
 ## When it fires
 
-Frontmatter triggers on defensive work — error handling, retry/backoff/timeout,
-validation, guards, fallbacks, config flags, one-example interfaces/factories,
-compat shims, tests for unreachable behaviour, unmeasured caching — and
-mid-edit when one is being added. No tell fires, skill says stop.
+It fires on error handling, retries, validation, fallbacks, config flags, compat
+shims and one-example abstractions, including mid-edit additions and plans that
+add machinery nobody asked for. If none of that fits, it says stop.
 
 ## How it works
 
