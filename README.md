@@ -1,7 +1,11 @@
 # just-enough-engineering
 
 <p align="center">
-  <img src="icon.svg" width="112" height="112" alt="Just enough engineering">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="icon.svg">
+    <source media="(prefers-color-scheme: light)" srcset="icon-light.svg">
+    <img src="icon.svg" width="112" height="112" alt="Just enough engineering">
+  </picture>
 </p>
 
 LLMs tend to over-architect by covering edge cases that may never occur.

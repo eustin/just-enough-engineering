@@ -17,6 +17,7 @@
     "skills/",
     "locale/",
     "icon.svg",
+    "icon-light.svg",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
