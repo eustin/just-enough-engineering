@@ -35,9 +35,10 @@ mid-edit when one is being added. No tell fires, skill says stop.
 
 ## How it works
 
-Prompt-only, with no tool, hook or enforcement. A five-question gate weighs
-probability and impact, then drops, handles locally, or restructures. A floor
-keeps auth, secrets and data loss, and skips are reported in one line.
+This is a prompt-only skill. It contains a five-question gate that decides
+whether a risk is worth mitigating and whether there is a "cheap" way to
+mitigate it. High-stakes areas like auth, secrets and data loss are mandatory
+and must be handled regardless of their likelihood.
 
 ## Development
 
