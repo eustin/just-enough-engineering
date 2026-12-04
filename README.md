@@ -19,8 +19,13 @@ DeepSeek Harness bundle.
 
 ## Install
 
-Any host that reads a `SKILL.md` copies the skill directory into its skills
-root.
+Any host with agent-skill support installs it with the Skills CLI.
+
+```sh
+npx skills add eustin/just-enough-engineering
+```
+
+Or copy the directory into a skills root by hand.
 
 ```sh
 git clone --depth 1 https://github.com/eustin/just-enough-engineering.git
