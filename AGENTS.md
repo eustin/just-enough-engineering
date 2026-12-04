@@ -26,5 +26,3 @@ when the skill contract changes (name, invocation or gate rules).
 - `npm test` checks bundle registration, locale, icon and patch wiring. Run it
   before commits that touch those.
 - Behaviour claims in `README.md` must match `SKILL.md`.
-- `icon.svg` and `icon-light.svg` are traced from supplied artwork. Re-trace
-  rather than hand-editing path data.
