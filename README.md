@@ -5,9 +5,9 @@ Under-architecting is no better, as sloppy code fails. This skill weighs each
 risk by the probability it materialises and the impact it has if it does. It
 then builds only what is just enough to mitigate it.
 
-Based on George Fairbanks's *Just Enough Software Architecture*, which holds
-that effort should match the risk of failure. It is an agent skill for any host
-that reads SKILL.md, and a DeepSeek Harness bundle.
+This is an agent skill based on George Fairbanks's *Just Enough Software
+Architecture*. It works with any host that reads a `SKILL.md`. It is also a
+DeepSeek Harness bundle.
 
 ## Install
 
