@@ -1,6 +1,6 @@
 {
   "name": "just-enough-engineering",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DeepSeek Harness bundle for the just-enough-engineering skill: gates error handling, retries, validation, config flags and abstractions on probability times impact before an agent adds them.",
   "type": "module",
   "main": "index.js",

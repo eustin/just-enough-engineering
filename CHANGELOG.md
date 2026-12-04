@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Docs: `AGENTS.md` with the release checklist and repo conventions.
+- Docs: the install command uses a `--profile <profile>` placeholder instead of
+  hardcoding `web`.
+
 ## 0.1.0
 
 - Initial release.
