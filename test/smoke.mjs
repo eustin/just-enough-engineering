@@ -45,7 +45,6 @@ test('manifest patch and exported files exist', () => {
     'cordis.patch.yml',
     'skills/',
     'locale/',
-    'docs/',
     'icon.svg',
     'README.md',
     'CHANGELOG.md',

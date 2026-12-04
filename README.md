@@ -33,11 +33,29 @@ validation, guards, fallbacks, config flags, one-example interfaces/factories,
 compat shims, tests for unreachable behaviour, unmeasured caching — and
 mid-edit when one is being added. No tell fires, skill says stop.
 
+## How it works
+
+The skill is prompt-only. It adds no tool, no hook, no runtime enforcement.
+
+- A table of tells names the moment over-engineering starts, with a cheap
+  default answer for each.
+- A five-question gate asks for a testable failure scenario, a probability, an
+  impact ranked by recoverability, a cheaper shape, and the opportunity cost.
+- Three answers are allowed: drop it, handle it locally, or hoist the case so it
+  cannot exist.
+- A floor lists what the gate may never dismiss: untrusted input, auth, secrets,
+  irreversible external effects, data loss, concurrency, observed incidents.
+- The decision surfaces in the reply as one line, so a skipped handler is
+  visible rather than mistaken for an oversight.
+
+The gate decides how much machinery a requirement gets. It never decides whether
+a requirement the human asked for exists.
+
 ## Development
 
 `npm test` runs the bundle smoke test. CI runs it on Node 22 for every push and
 PR.
 
-## Docs and license
+## License
 
-Detail: [docs/DETAIL.md](https://github.com/eustin/just-enough-engineering/blob/main/docs/DETAIL.md). MIT.
+MIT.
