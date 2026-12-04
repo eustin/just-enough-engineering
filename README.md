@@ -1,8 +1,15 @@
 # just-enough-engineering
 
-Agent skill that gates defensive machinery — error handling, retries,
-validation, config flags, abstractions — on probability × impact before
-writing it, and says in one line what it skipped. Based on George Fairbanks's
+Agent skill that gates defensive machinery on probability × impact before
+writing it, and says in one line what it skipped.
+
+Defensive machinery is code whose only job is to guard against a failure: a
+retry, a fallback, a validation, a config flag, an abstraction built from one
+example. Probability × impact is the risk estimate the gate uses: how likely
+that failure is, times how much it costs when it happens. High risk earns the
+machinery, low risk earns a noted skip.
+
+Based on George Fairbanks's
 *Just Enough Software Architecture*: effort should match the risk of failure.
 Also a DeepSeek Harness bundle.
 
