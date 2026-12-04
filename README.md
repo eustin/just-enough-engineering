@@ -29,8 +29,9 @@ dsh plugin --profile web add github:eustin/just-enough-engineering
 ## When it fires
 
 It fires on error handling, retries, validation, fallbacks, config flags and
-interfaces built from a single implementation, including mid-edit additions and
-plans that add machinery nobody asked for. If none of that fits, it says stop.
+interfaces built from a single implementation. It also fires mid-edit when one
+of those is being added, and when a plan starts adding machinery nobody asked
+for. If none of those apply, it stays out of the way.
 
 ## How it works
 
